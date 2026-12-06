@@ -17,22 +17,28 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
+      - name: Install Japanese font
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-ipaexfont-gothic
+
       - name: Install libraries
-        run: pip install pandas matplotlib japanize-matplotlib
+        run: pip install pandas matplotlib
 
       - name: Make report
         run: python cds_daily.py --delete-raw
+
+      - name: Diagnostics
+        run: python cds_daily.py --inspect > docs/inspect.txt 2>&1 || true
 
       - name: Save results
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/history.csv data/processed_days.txt docs/
+          git add data/history.csv data/processed_days.txt data/version.txt docs/
           git diff --cached --quiet || git commit -m "CDS report $(date -u +%Y-%m-%d)"
           git push
