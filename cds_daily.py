@@ -73,6 +73,8 @@ RAW_DIR = BASE / "data" / "raw"
 OUT_DIR = BASE / "docs"          # GitHub Pages でそのまま公開できるフォルダ
 HISTORY = BASE / "data" / "history.csv"
 DONE = BASE / "data" / "processed_days.txt"
+VERSION_FILE = BASE / "data" / "version.txt"
+DATA_VERSION = "2"   # 集計方法を変えたら数字を上げる → 履歴を作り直す
 
 # =====================================================================
 # ダウンロード
@@ -188,21 +190,41 @@ def row_spread(price, notation, coupon_bp, t, is_index_hy):
     note = str(notation).lower() if notation is not None else ""
     v = float(price)
 
-    if "basis" in note or note.strip() in ("3", "bps", "bp"):
+    def as_spread(x):
+        # スプレッドの単位を大きさで判定：0.021=小数, 2.1=パーセント, 210=bp
+        if abs(x) < 0.2:
+            return x * 1e4
+        if abs(x) < 20:
+            return x * 100
+        return x
+
+    if is_index_hy and 50 <= v <= 150:             # HY指数は価格（例 105.5）で取引される
+        s = upfront_to_spread(100 - v, coupon_bp, t)
+    elif "basis" in note or note.strip() in ("3", "bps", "bp"):
         s = v * 1e4 if abs(v) < 1 else v
     elif "percent" in note or note.strip() in ("2", "%"):
         p = v * 100 if abs(v) <= 1.5 else v       # 0.02 → 2ポイント
-        if 50 <= p <= 150:                         # 債券型の価格（HY指数など）
+        if 50 <= p <= 150:                         # 債券型の価格
             p = 100 - p
         s = upfront_to_spread(p, coupon_bp, t)
     else:                                          # 表記が無い場合は大きさで推定
-        if is_index_hy and 50 <= v <= 150:
-            s = upfront_to_spread(100 - v, coupon_bp, t)
-        elif abs(v) >= 1:
-            s = v
-        else:
-            s = v * 1e4
-    return s if 1 <= s <= 20000 else float("nan")
+        s = as_spread(v)
+    return s if 5 <= s <= 20000 else float("nan")
+
+
+def drop_outliers(hist):
+    """直近の水準から極端に外れた日（単位の読み違いなど）を除く。"""
+    keep = []
+    for _, g in hist.sort_values("date").groupby("name"):
+        vals, ok = [], []
+        for v in g["spread_bp"]:
+            ref = pd.Series(vals[-10:]).median() if len(vals) >= 3 else None
+            good = ref is None or 0.4 <= v / ref <= 2.5
+            ok.append(good)
+            if good:
+                vals.append(v)
+        keep.append(g[ok])
+    return pd.concat(keep) if keep else hist
 
 # =====================================================================
 # 1ファイル → 銘柄ごとの当日スプレッド
@@ -285,6 +307,12 @@ def load_done():
 
 def update_history(asof, backfill, download_ok=True, keep_raw=True):
     """まだ処理していない日だけ取得・集計して履歴に追加する。"""
+    if not VERSION_FILE.exists() or VERSION_FILE.read_text().strip() != DATA_VERSION:
+        print("集計方法が変わったため、履歴を作り直します。")
+        HISTORY.unlink(missing_ok=True)
+        DONE.unlink(missing_ok=True)
+        VERSION_FILE.parent.mkdir(parents=True, exist_ok=True)
+        VERSION_FILE.write_text(DATA_VERSION + "\n")
     hist = load_history()
     done = load_done()
     if backfill:
@@ -333,7 +361,8 @@ def update_history(asof, backfill, download_ok=True, keep_raw=True):
 
 
 def to_wide(hist, start, end):
-    h = hist[(hist["date"] >= start) & (hist["date"] <= end)]
+    h = drop_outliers(hist)
+    h = h[(h["date"] >= start) & (h["date"] <= end)]
     if h.empty:
         return pd.DataFrame()
     return h.pivot_table(index="date", columns="name", values="spread_bp").sort_index()
@@ -490,27 +519,38 @@ def write_html(table, last_day):
 
 # =====================================================================
 
-def inspect(asof):
+def inspect(asof, days=10):
+    """銘柄名の表記や列の中身を確認するための診断（docs/inspect.txt に保存して使う）。"""
+    probes = {"CoreWeave": r"weave|crwv", "Equinix": r"equinix", "Oracle(all)": r"oracle",
+              "SoftBank": r"softbank", "CDX HY": r"cdx.{0,4}na.{0,4}hy"}
     for src in ("sec", "cftc"):
-        path = None
-        files = sorted(RAW_DIR.glob(f"{src.upper()}_CUMULATIVE_CREDITS_*.zip"))
-        if files:
-            path = files[-1]
-        else:
-            for i in range(1, 8):
-                d = asof - dt.timedelta(days=i)
-                if d.weekday() < 5 and (path := download(src, d)):
-                    break
-        if not path:
+        frames = []
+        for i in range(1, days + 1):
+            d = asof - dt.timedelta(days=i)
+            if d.weekday() >= 5:
+                continue
+            path = download(src, d)
+            if path:
+                f = read_zip(path)
+                f.insert(0, "_file_date", d.isoformat())
+                frames.append(f)
+        if not frames:
             print(f"{src.upper()}: ファイルなし")
             continue
-        df = read_zip(path)
-        print(f"\n===== {path.name}  ({len(df)} 行) =====")
+        df = pd.concat(frames, ignore_index=True)
+        print(f"\n===== {src.upper()} 直近{len(frames)}営業日 ({len(df)} 行) =====")
         print("列名:", list(df.columns))
-        print("\n先頭3行:")
-        print(df.head(3).T.to_string())
-        top = name_text(df).str.slice(0, 120).value_counts().head(40)
-        print("\nよく出る銘柄名（上位40）:")
+        print("\n銘柄名の列として使っている列:",
+              [c for c in df.columns if any(k in c.lower() for k in
+               ("underl", "entity", "fisn", "product", "index", "reference", "asset"))])
+        alltext = df.fillna("").astype(str).agg(" | ".join, axis=1)
+        for label, pat in probes.items():
+            m = alltext.str.contains(pat, case=False, regex=True)
+            print(f"\n--- {label}: {int(m.sum())} 行 ---")
+            if m.any():
+                print(df[m].head(4).T.to_string())
+        top = name_text(df).str.slice(0, 150).value_counts().head(60)
+        print("\nよく出る銘柄名（上位60）:")
         print(top.to_string())
 
 
