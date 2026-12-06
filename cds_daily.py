@@ -51,7 +51,6 @@ ENTITIES = {
     "Meta":             (r"meta\s*platforms",                     100, "sec"),
     "Alphabet":         (r"alphabet",                             100, "sec"),
     "Amazon":           (r"amazon",                               100, "sec"),
-    "Oracle Japan":     (r"oracle.*japan|japan.*oracle",          100, "sec"),
     "Microsoft":        (r"microsoft",                            100, "sec"),
     "北米投資適格債":   (r"cdx[\s._-]*na[\s._-]*ig",              100, "cftc"),
     "北米ハイイールド債": (r"cdx[\s._-]*na[\s._-]*hy",            500, "cftc"),
@@ -74,7 +73,7 @@ OUT_DIR = BASE / "docs"          # GitHub Pages でそのまま公開できる�
 HISTORY = BASE / "data" / "history.csv"
 DONE = BASE / "data" / "processed_days.txt"
 VERSION_FILE = BASE / "data" / "version.txt"
-DATA_VERSION = "2"   # 集計方法を変えたら数字を上げる → 履歴を作り直す
+DATA_VERSION = "3"   # 集計方法を変えたら数字を上げる → 履歴を作り直す
 
 # =====================================================================
 # ダウンロード
@@ -198,8 +197,9 @@ def row_spread(price, notation, coupon_bp, t, is_index_hy):
             return x * 100
         return x
 
-    if is_index_hy and 50 <= v <= 150:             # HY指数は価格（例 105.5）で取引される
-        s = upfront_to_spread(100 - v, coupon_bp, t)
+    hy_px = v * 1e4 if abs(v) < 1 else v           # HY指数は価格（例 105.5、0.010550 と書かれることも）
+    if is_index_hy and 50 <= hy_px <= 150:
+        s = upfront_to_spread(100 - hy_px, coupon_bp, t)
     elif "basis" in note or note.strip() in ("3", "bps", "bp"):
         s = v * 1e4 if abs(v) < 1 else v
     elif "percent" in note or note.strip() in ("2", "%"):
@@ -230,7 +230,33 @@ def drop_outliers(hist):
 # 1ファイル → 銘柄ごとの当日スプレッド
 # =====================================================================
 
-def extract(path, source):
+def last_coupon_date(d):
+    """d より前の直近の標準クーポン日（3/6/9/12月の20日）。"""
+    for back in range(0, 5):
+        y, m = d.year, d.month - 3 * back
+        while m <= 0:
+            m += 12
+            y -= 1
+        q = (m - 1) // 3 * 3 + 3
+        c = dt.date(y, q, 20)
+        if c < d:
+            return c
+    return d - dt.timedelta(days=45)
+
+
+def upfront_candidates(payment, notional, coupon_bp, t, eff):
+    """「前払い金（UFRO）」だけが記録された取引から、スプレッドの候補を2つ作る。
+    支払い方向が公開データに無いため、買い手払い・売り手払いの両方を計算する。"""
+    c = payment / notional * 100                         # 現金の支払額（額面に対するポイント）
+    acc = coupon_bp / 1e4 * (eff - last_coupon_date(eff)).days / 360 * 100   # 経過クーポン
+    s_buyer = upfront_to_spread(c + acc, coupon_bp, t)   # 買い手が払った場合
+    s_seller = upfront_to_spread(acc - c, coupon_bp, t)  # 売り手が払った場合
+    ok = lambda x: not math.isnan(x) and 5 <= x <= 20000
+    return (s_buyer if ok(s_buyer) else None, s_seller if ok(s_seller) else None)
+
+
+def extract(path, source, refs=None):
+    refs = refs or {}
     df = read_zip(path)
     if df.empty:
         return []
@@ -244,6 +270,10 @@ def extract(path, source):
     c_spread = find_col(df, "spread", exclude=("notation", "currency"))
     c_snote = find_col(df, "spread", "notation", exclude=("currency",))
     c_coupon = find_col(df, "fixed", "rate", exclude=("notation",))
+    c_pay = find_col(df, "other", "payment", "amount")
+    c_ptype = find_col(df, "other", "payment", "type")
+    c_notional = find_col(df, "notional", "amount", exclude=("effect",))
+    c_eff = find_col(df, "effective", "date", exclude=("notional",))
 
     # 取消・訂正を除外
     if c_action:
@@ -262,7 +292,7 @@ def extract(path, source):
         sub = df[m]
         if sub.empty:
             continue
-        values = []
+        values, pairs = [], []
         for idx, r in sub.iterrows():
             # 残存年数（5年物だけ使う）
             t = 5.0
@@ -282,6 +312,31 @@ def extract(path, source):
                                coupon, t, "hy" in label.lower() or "ハイイールド" in label)
             if not math.isnan(s):
                 values.append(s)
+                continue
+            # 価格もスプレッドも無い取引は、前払い金と想定元本から逆算する
+            if c_pay and c_notional and c_ptype and "UFRO" in str(r[c_ptype]).upper():
+                notional_txt = str(r[c_notional])
+                if "+" in notional_txt:          # 想定元本が「5,000,000+」のように伏せられたものは使えない
+                    continue
+                pay = to_num(pd.Series([r[c_pay]])).iloc[0]
+                notional = to_num(pd.Series([notional_txt])).iloc[0]
+                eff = pd.to_datetime(r[c_eff], errors="coerce").date() if c_eff and pd.notna(r[c_eff]) else None
+                if eff is None and pd.notna(exec_d[idx]):
+                    eff = exec_d[idx] + dt.timedelta(days=1)
+                if pd.notna(pay) and pay > 0 and pd.notna(notional) and notional > 0 and eff:
+                    pairs.append(upfront_candidates(pay, notional, coupon, t, eff))
+        # 支払い方向の判定：同じ日の価格ベースの値 → 無ければ前回の水準 → 無ければクーポン500の銘柄は買い手払い
+        ref = float(pd.Series(values).median()) if values else refs.get(label)
+        for buyer, seller in pairs:
+            cands = [x for x in (buyer, seller) if x is not None]
+            if not cands:
+                continue
+            if ref:
+                best = min(cands, key=lambda x: abs(math.log(x / ref)))
+                if 0.5 <= best / ref <= 2.0:
+                    values.append(best)
+            elif default_coupon >= 500 and buyer is not None:
+                values.append(buyer)
         if values:
             # 外れ値に強い中央値を当日の値とする
             out.append({"date": day, "name": label,
@@ -329,6 +384,8 @@ def update_history(asof, backfill, download_ok=True, keep_raw=True):
         return hist
     print(f"未処理の営業日: {len(todo)} 日")
     for day in todo:
+        prev = hist[hist["date"] < day].sort_values("date")
+        refs = prev.groupby("name")["spread_bp"].last().to_dict() if len(prev) else {}
         rows, got = [], 0
         for src in sources:
             path = download(src, day) if download_ok else None
@@ -339,7 +396,7 @@ def update_history(asof, backfill, download_ok=True, keep_raw=True):
                 continue
             got += 1
             try:
-                rows += extract(path, src)
+                rows += extract(path, src, refs)
             except Exception as e:
                 print(f"  ! {path.name} の読み込みに失敗: {e}")
             if not keep_raw:
