@@ -1,3 +1,4 @@
+  + SEC 2026-12-30: 0.1 MB
   + SEC 2026-12-29: 0.1 MB
   + SEC 2026-12-28: 0.0 MB
   + SEC 2026-12-25: 0.0 MB
@@ -6,127 +7,127 @@
   + SEC 2026-12-22: 0.1 MB
   + SEC 2026-12-21: 0.1 MB
 
-===== SEC 直近7営業日 (6659 行) =====
+===== SEC 直近8営業日 (7408 行) =====
 列名: ['_file_date', 'Dissemination Identifier', 'Original Dissemination Identifier', 'Action type', 'Event type', 'Event timestamp', 'Amendment indicator', 'Asset Class', 'Product name', 'Cleared', 'Mandatory clearing indicator', 'Execution Timestamp', 'Effective Date', 'Expiration Date', 'Maturity date of the underlier', 'Non-standardized term indicator', 'Platform identifier', 'Prime brokerage transaction indicator', 'Block trade election indicator', 'Large notional off-facility swap election indicator', 'Notional amount-Leg 1', 'Notional amount-Leg 2', 'Notional currency-Leg 1', 'Notional currency-Leg 2', 'Notional quantity-Leg 1', 'Notional quantity-Leg 2', 'Total notional quantity-Leg 1', 'Total notional quantity-Leg 2', 'Quantity frequency multiplier-Leg 1', 'Quantity frequency multiplier-Leg 2', 'Quantity unit of measure-Leg 1', 'Quantity unit of measure-Leg 2', 'Quantity frequency-Leg 1', 'Quantity frequency-Leg 2', 'Notional amount in effect on associated effective date-Leg 1', 'Notional amount in effect on associated effective date-Leg 2', 'Effective date of the notional amount-Leg 1', 'Effective date of the notional amount-Leg 2', 'End date of the notional amount-Leg 1', 'End date of the notional amount-Leg 2', 'Call amount', 'Call currency', 'Put amount', 'Put currency', 'Exchange rate', 'Exchange rate basis', 'First exercise date', 'Fixed rate-Leg 1', 'Fixed rate-Leg 2', 'Option Premium Amount', 'Option Premium Currency', 'Price', 'Price unit of measure', 'Spread-Leg 1', 'Spread-Leg 2', 'Spread currency-Leg 1', 'Spread currency-Leg 2', 'Strike Price', 'Strike price currency/currency pair', 'Post-priced swap indicator', 'Price currency', 'Price notation', 'Spread notation-Leg 1', 'Spread notation-Leg 2', 'Strike price notation', 'Fixed rate day count convention-leg 1', 'Fixed rate day count convention-leg 2', 'Floating rate day count convention-leg 1', 'Floating rate day count convention-leg 2', 'Floating rate reset frequency period-leg 1', 'Floating rate reset frequency period-leg 2', 'Floating rate reset frequency period multiplier-leg 1', 'Floating rate reset frequency period multiplier-leg 2', 'Other payment amount', 'Fixed rate payment frequency period-Leg 1', 'Floating rate payment frequency period-Leg 1', 'Fixed rate payment frequency period-Leg 2', 'Floating rate payment frequency period-Leg 2', 'Fixed rate payment frequency period multiplier-Leg 1', 'Floating rate payment frequency period multiplier-Leg 1', 'Fixed rate payment frequency period multiplier-Leg 2', 'Floating rate payment frequency period multiplier-Leg 2', 'Other payment type', 'Other payment currency', 'Settlement currency-Leg 1', 'Settlement currency-Leg 2', 'Settlement location', 'Collateralisation category', 'Custom basket indicator', 'Index factor', 'Underlier ID-Leg 1', 'Underlier ID-Leg 2', 'Underlier ID source-Leg 1', 'Underlying Asset Name', 'Underlying asset subtype or underlying contract subtype-Leg 1', 'Underlying asset subtype or underlying contract subtype-Leg 2', 'Embedded Option type', 'Option Type', 'Option Style', 'Package indicator', 'Package transaction price', 'Package transaction price currency', 'Package transaction price notation', 'Package transaction spread', 'Package transaction spread currency', 'Package transaction spread notation', 'Physical delivery location-Leg 1', 'Delivery Type', 'Unique Product Identifier', 'UPI FISN', 'UPI Underlier Name']
 
 銘柄名の列として使っている列: ['Asset Class', 'Product name', 'Maturity date of the underlier', 'Index factor', 'Underlier ID-Leg 1', 'Underlier ID-Leg 2', 'Underlier ID source-Leg 1', 'Underlying Asset Name', 'Underlying asset subtype or underlying contract subtype-Leg 1', 'Underlying asset subtype or underlying contract subtype-Leg 2', 'Unique Product Identifier', 'UPI FISN', 'UPI Underlier Name']
 
---- CoreWeave: 11 行 ---
-                                                                                                      615                                          1232                       1678                                         2174
-_file_date                                                                                      2026-12-29                                   2026-12-25                 2026-12-24                                   2026-12-24
-Dissemination Identifier                                                               7119775581000001401                          7084423567000000301        7065870450000000101                          7065474797000000201
-Original Dissemination Identifier                                                      4514785792000000601                          4514785792000000601        4545662762000001501                          4514785792000000601
-Action type                                                                                           MODI                                         MODI                       CORR                                         MODI
-Event type                                                                                            TRAD                                         TRAD                        NaN                                         TRAD
-Event timestamp                                                                       2026-12-29T00:24:30Z                         2026-12-25T00:24:03Z       2026-12-24T03:21:44Z                         2026-12-24T00:49:10Z
-Amendment indicator                                                                                   TRUE                                         TRUE                        NaN                                         TRUE
-Asset Class                                                                                             CR                                           CR                         CR                                           CR
-Product name                                                                                           NaN                                          NaN                        NaN                                          NaN
-Cleared                                                                                                  N                                            N                          N                                            N
-Mandatory clearing indicator                                                                           NaN                                          NaN                        NaN                                          NaN
-Execution Timestamp                                                                   2026-07-31T14:51:33Z                         2026-07-31T14:51:33Z       2026-07-31T08:30:00Z                         2026-07-31T14:51:33Z
-Effective Date                                                                                  2026-11-25                                   2026-11-25                 2026-07-16                                   2026-11-25
-Expiration Date                                                                                 2031-09-30                                   2031-09-30                 2026-12-24                                   2031-09-30
-Maturity date of the underlier                                                                         NaN                                          NaN                        NaN                                          NaN
-Non-standardized term indicator                                                                      FALSE                                        FALSE                      FALSE                                        FALSE
-Platform identifier                                                                                   XOFF                                         XOFF                       BILT                                         XOFF
-Prime brokerage transaction indicator                                                                  NaN                                          NaN                        NaN                                          NaN
-Block trade election indicator                                                                         NaN                                          NaN                        NaN                                          NaN
-Large notional off-facility swap election indicator                                                    NaN                                          NaN                        NaN                                          NaN
-Notional amount-Leg 1                                                                                    5                                            5                 5,000,000+                                            5
-Notional amount-Leg 2                                                                                  NaN                                          NaN                        NaN                                          NaN
-Notional currency-Leg 1                                                                                USD                                          USD                        USD                                          USD
-Notional currency-Leg 2                                                                                NaN                                          NaN                        NaN                                          NaN
-Notional quantity-Leg 1                                                                                NaN                                          NaN                        NaN                                          NaN
-Notional quantity-Leg 2                                                                                NaN                                          NaN                        NaN                                          NaN
-Total notional quantity-Leg 1                                                                          NaN                                          NaN                        NaN                                          NaN
-Total notional quantity-Leg 2                                                                          NaN                                          NaN                        NaN                                          NaN
-Quantity frequency multiplier-Leg 1                                                                    NaN                                          NaN                        NaN                                          NaN
-Quantity frequency multiplier-Leg 2                                                                    NaN                                          NaN                        NaN                                          NaN
-Quantity unit of measure-Leg 1                                                                         NaN                                          NaN                        NaN                                          NaN
-Quantity unit of measure-Leg 2                                                                         NaN                                          NaN                        NaN                                          NaN
-Quantity frequency-Leg 1                                                                               NaN                                          NaN                        NaN                                          NaN
-Quantity frequency-Leg 2                                                                               NaN                                          NaN                        NaN                                          NaN
-Notional amount in effect on associated effective date-Leg 1                                           NaN                                          NaN                        NaN                                          NaN
-Notional amount in effect on associated effective date-Leg 2                                           NaN                                          NaN                        NaN                                          NaN
-Effective date of the notional amount-Leg 1                                                            NaN                                          NaN                        NaN                                          NaN
-Effective date of the notional amount-Leg 2                                                            NaN                                          NaN                        NaN                                          NaN
-End date of the notional amount-Leg 1                                                                  NaN                                          NaN                        NaN                                          NaN
-End date of the notional amount-Leg 2                                                                  NaN                                          NaN                        NaN                                          NaN
-Call amount                                                                                            NaN                                          NaN                        NaN                                          NaN
-Call currency                                                                                          NaN                                          NaN                        NaN                                          NaN
-Put amount                                                                                             NaN                                          NaN                        NaN                                          NaN
-Put currency                                                                                           NaN                                          NaN                        NaN                                          NaN
-Exchange rate                                                                                          NaN                                          NaN                        NaN                                          NaN
-Exchange rate basis                                                                                    NaN                                          NaN                        NaN                                          NaN
-First exercise date                                                                                    NaN                                          NaN                        NaN                                          NaN
-Fixed rate-Leg 1                                                                                       NaN                                          NaN                        NaN                                          NaN
-Fixed rate-Leg 2                                                                                       NaN                                          NaN                        NaN                                          NaN
-Option Premium Amount                                                                                  NaN                                          NaN                        NaN                                          NaN
-Option Premium Currency                                                                                NaN                                          NaN                        NaN                                          NaN
-Price                                                                                                  NaN                                          NaN                        NaN                                          NaN
-Price unit of measure                                                                                  NaN                                          NaN                        NaN                                          NaN
-Spread-Leg 1                                                                                         0.011                                        0.011                      0.011                                        0.011
-Spread-Leg 2                                                                                           NaN                                          NaN                        NaN                                          NaN
-Spread currency-Leg 1                                                                                  NaN                                          NaN                        NaN                                          NaN
-Spread currency-Leg 2                                                                                  NaN                                          NaN                        NaN                                          NaN
-Strike Price                                                                                           NaN                                          NaN                        NaN                                          NaN
-Strike price currency/currency pair                                                                    NaN                                          NaN                        NaN                                          NaN
-Post-priced swap indicator                                                                           false                                        false                      false                                        false
-Price currency                                                                                         NaN                                          NaN                        NaN                                          NaN
-Price notation                                                                                         NaN                                          NaN                        NaN                                          NaN
-Spread notation-Leg 1                                                                                    3                                            3                          3                                            3
-Spread notation-Leg 2                                                                                  NaN                                          NaN                        NaN                                          NaN
-Strike price notation                                                                                  NaN                                          NaN                        NaN                                          NaN
-Fixed rate day count convention-leg 1                                                                  NaN                                          NaN                        NaN                                          NaN
-Fixed rate day count convention-leg 2                                                                  NaN                                          NaN                        NaN                                          NaN
-Floating rate day count convention-leg 1                                                              A004                                         A004                       A004                                         A004
-Floating rate day count convention-leg 2                                                               NaN                                          NaN                        NaN                                          NaN
-Floating rate reset frequency period-leg 1                                                             NaN                                          NaN                       ADHO                                          NaN
-Floating rate reset frequency period-leg 2                                                             NaN                                          NaN                        NaN                                          NaN
-Floating rate reset frequency period multiplier-leg 1                                                  NaN                                          NaN                          1                                          NaN
-Floating rate reset frequency period multiplier-leg 2                                                  NaN                                          NaN                        NaN                                          NaN
-Other payment amount                                                                                   NaN                                          NaN                        NaN                                          NaN
-Fixed rate payment frequency period-Leg 1                                                              NaN                                          NaN                        NaN                                          NaN
-Floating rate payment frequency period-Leg 1                                                          MNTH                                         MNTH                       ADHO                                         MNTH
-Fixed rate payment frequency period-Leg 2                                                              NaN                                          NaN                        NaN                                          NaN
-Floating rate payment frequency period-Leg 2                                                           NaN                                          NaN                        NaN                                          NaN
-Fixed rate payment frequency period multiplier-Leg 1                                                   NaN                                          NaN                        NaN                                          NaN
-Floating rate payment frequency period multiplier-Leg 1                                                  1                                            1                          1                                            1
-Fixed rate payment frequency period multiplier-Leg 2                                                   NaN                                          NaN                        NaN                                          NaN
-Floating rate payment frequency period multiplier-Leg 2                                                NaN                                          NaN                        NaN                                          NaN
-Other payment type                                                                                     NaN                                          NaN                        NaN                                          NaN
-Other payment currency                                                                                 NaN                                          NaN                        NaN                                          NaN
-Settlement currency-Leg 1                                                                              USD                                          USD                        USD                                          USD
-Settlement currency-Leg 2                                                                              NaN                                          NaN                        NaN                                          NaN
-Settlement location                                                                                    NaN                                          NaN                        NaN                                          NaN
-Collateralisation category                                                                             NaN                                          NaN                        NaN                                          NaN
-Custom basket indicator                                                                              false                                        false                      false                                        false
-Index factor                                                                                           NaN                                          NaN                        NaN                                          NaN
-Underlier ID-Leg 1                                                                               21882EAB4                                    21882EAB4                   LX293985                                    21882EAB4
-Underlier ID-Leg 2                                                                                     NaN                                          NaN                        NaN                                          NaN
-Underlier ID source-Leg 1                                                                            CUSIP                                        CUSIP                SingleOther                                        CUSIP
-Underlying Asset Name                                          Coreweave Financing DDTL V 7/26 DDTL_334027  Coreweave Financing DDTL V 7/26 DDTL_334027  COREWEAVE (7/26) TRS-DDTL  Coreweave Financing DDTL V 7/26 DDTL_334027
-Underlying asset subtype or underlying contract subtype-Leg 1                                          NaN                                          NaN                        NaN                                          NaN
-Underlying asset subtype or underlying contract subtype-Leg 2                                          NaN                                          NaN                        NaN                                          NaN
-Embedded Option type                                                                                   NaN                                          NaN                        NaN                                          NaN
-Option Type                                                                                            NaN                                          NaN                        NaN                                          NaN
-Option Style                                                                                           NaN                                          NaN                        NaN                                          NaN
-Package indicator                                                                                    FALSE                                        FALSE                      FALSE                                        FALSE
-Package transaction price                                                                              NaN                                          NaN                        NaN                                          NaN
-Package transaction price currency                                                                     NaN                                          NaN                        NaN                                          NaN
-Package transaction price notation                                                                     NaN                                          NaN                        NaN                                          NaN
-Package transaction spread                                                                             NaN                                          NaN                        NaN                                          NaN
-Package transaction spread currency                                                                    NaN                                          NaN                        NaN                                          NaN
-Package transaction spread notation                                                                    NaN                                          NaN                        NaN                                          NaN
-Physical delivery location-Leg 1                                                                       NaN                                          NaN                        NaN                                          NaN
-Delivery Type                                                                                          NaN                                          NaN                        NaN                                          NaN
-Unique Product Identifier                                                                     QZ7DJ6TKR76N                                 QZ7DJ6TKR76N               QZDN99PRQFRT                                 QZ7DJ6TKR76N
-UPI FISN                                                                          NA/Cr Sw Oth Oth Corp Cs                     NA/Cr Sw Oth Oth Corp Cs             NA/CDS Corp SN                     NA/Cr Sw Oth Oth Corp Cs
-UPI Underlier Name                                                                                     NaN                                          NaN         No name obtainable                                          NaN
+--- CoreWeave: 13 行 ---
+                                                                               194                                          381                                          1364                                         1981
+_file_date                                                               2026-12-30                                   2026-12-30                                   2026-12-29                                   2026-12-25
+Dissemination Identifier                                        7160902703000000101                          7142941559000000101                          7119775581000001401                          7084423567000000301
+Original Dissemination Identifier                                               NaN                          4514785792000000601                          4514785792000000601                          4514785792000000601
+Action type                                                                    NEWT                                         MODI                                         MODI                                         MODI
+Event type                                                                     TRAD                                         TRAD                                         TRAD                                         TRAD
+Event timestamp                                                2026-12-30T14:53:46Z                         2026-12-30T00:24:24Z                         2026-12-29T00:24:30Z                         2026-12-25T00:24:03Z
+Amendment indicator                                                             NaN                                         TRUE                                         TRUE                                         TRUE
+Asset Class                                                                      CR                                           CR                                           CR                                           CR
+Product name                                                                    NaN                                          NaN                                          NaN                                          NaN
+Cleared                                                                           I                                            N                                            N                                            N
+Mandatory clearing indicator                                                    NaN                                          NaN                                          NaN                                          NaN
+Execution Timestamp                                            2026-12-30T14:53:46Z                         2026-07-31T14:51:33Z                         2026-07-31T14:51:33Z                         2026-07-31T14:51:33Z
+Effective Date                                                           2026-12-31                                   2026-11-25                                   2026-11-25                                   2026-11-25
+Expiration Date                                                          2030-12-20                                   2031-09-30                                   2031-09-30                                   2031-09-30
+Maturity date of the underlier                                                  NaN                                          NaN                                          NaN                                          NaN
+Non-standardized term indicator                                                 NaN                                        FALSE                                        FALSE                                        FALSE
+Platform identifier                                                            BILT                                         XOFF                                         XOFF                                         XOFF
+Prime brokerage transaction indicator                                           NaN                                          NaN                                          NaN                                          NaN
+Block trade election indicator                                                  NaN                                          NaN                                          NaN                                          NaN
+Large notional off-facility swap election indicator                             NaN                                          NaN                                          NaN                                          NaN
+Notional amount-Leg 1                                                     2,000,000                                            5                                            5                                            5
+Notional amount-Leg 2                                                           NaN                                          NaN                                          NaN                                          NaN
+Notional currency-Leg 1                                                         USD                                          USD                                          USD                                          USD
+Notional currency-Leg 2                                                         NaN                                          NaN                                          NaN                                          NaN
+Notional quantity-Leg 1                                                         NaN                                          NaN                                          NaN                                          NaN
+Notional quantity-Leg 2                                                         NaN                                          NaN                                          NaN                                          NaN
+Total notional quantity-Leg 1                                                   NaN                                          NaN                                          NaN                                          NaN
+Total notional quantity-Leg 2                                                   NaN                                          NaN                                          NaN                                          NaN
+Quantity frequency multiplier-Leg 1                                             NaN                                          NaN                                          NaN                                          NaN
+Quantity frequency multiplier-Leg 2                                             NaN                                          NaN                                          NaN                                          NaN
+Quantity unit of measure-Leg 1                                                  NaN                                          NaN                                          NaN                                          NaN
+Quantity unit of measure-Leg 2                                                  NaN                                          NaN                                          NaN                                          NaN
+Quantity frequency-Leg 1                                                        NaN                                          NaN                                          NaN                                          NaN
+Quantity frequency-Leg 2                                                        NaN                                          NaN                                          NaN                                          NaN
+Notional amount in effect on associated effective date-Leg 1                    NaN                                          NaN                                          NaN                                          NaN
+Notional amount in effect on associated effective date-Leg 2                    NaN                                          NaN                                          NaN                                          NaN
+Effective date of the notional amount-Leg 1                                     NaN                                          NaN                                          NaN                                          NaN
+Effective date of the notional amount-Leg 2                                     NaN                                          NaN                                          NaN                                          NaN
+End date of the notional amount-Leg 1                                           NaN                                          NaN                                          NaN                                          NaN
+End date of the notional amount-Leg 2                                           NaN                                          NaN                                          NaN                                          NaN
+Call amount                                                                     NaN                                          NaN                                          NaN                                          NaN
+Call currency                                                                   NaN                                          NaN                                          NaN                                          NaN
+Put amount                                                                      NaN                                          NaN                                          NaN                                          NaN
+Put currency                                                                    NaN                                          NaN                                          NaN                                          NaN
+Exchange rate                                                                   NaN                                          NaN                                          NaN                                          NaN
+Exchange rate basis                                                             NaN                                          NaN                                          NaN                                          NaN
+First exercise date                                                             NaN                                          NaN                                          NaN                                          NaN
+Fixed rate-Leg 1                                                               0.05                                          NaN                                          NaN                                          NaN
+Fixed rate-Leg 2                                                                NaN                                          NaN                                          NaN                                          NaN
+Option Premium Amount                                                           NaN                                          NaN                                          NaN                                          NaN
+Option Premium Currency                                                         NaN                                          NaN                                          NaN                                          NaN
+Price                                                                           NaN                                          NaN                                          NaN                                          NaN
+Price unit of measure                                                           NaN                                          NaN                                          NaN                                          NaN
+Spread-Leg 1                                                                    NaN                                        0.011                                        0.011                                        0.011
+Spread-Leg 2                                                                    NaN                                          NaN                                          NaN                                          NaN
+Spread currency-Leg 1                                                           NaN                                          NaN                                          NaN                                          NaN
+Spread currency-Leg 2                                                           NaN                                          NaN                                          NaN                                          NaN
+Strike Price                                                                    NaN                                          NaN                                          NaN                                          NaN
+Strike price currency/currency pair                                             NaN                                          NaN                                          NaN                                          NaN
+Post-priced swap indicator                                                    false                                        false                                        false                                        false
+Price currency                                                                  NaN                                          NaN                                          NaN                                          NaN
+Price notation                                                                  NaN                                          NaN                                          NaN                                          NaN
+Spread notation-Leg 1                                                           NaN                                            3                                            3                                            3
+Spread notation-Leg 2                                                           NaN                                          NaN                                          NaN                                          NaN
+Strike price notation                                                           NaN                                          NaN                                          NaN                                          NaN
+Fixed rate day count convention-leg 1                                          A004                                          NaN                                          NaN                                          NaN
+Fixed rate day count convention-leg 2                                           NaN                                          NaN                                          NaN                                          NaN
+Floating rate day count convention-leg 1                                        NaN                                         A004                                         A004                                         A004
+Floating rate day count convention-leg 2                                        NaN                                          NaN                                          NaN                                          NaN
+Floating rate reset frequency period-leg 1                                      NaN                                          NaN                                          NaN                                          NaN
+Floating rate reset frequency period-leg 2                                      NaN                                          NaN                                          NaN                                          NaN
+Floating rate reset frequency period multiplier-leg 1                           NaN                                          NaN                                          NaN                                          NaN
+Floating rate reset frequency period multiplier-leg 2                           NaN                                          NaN                                          NaN                                          NaN
+Other payment amount                                                   297221.40589                                          NaN                                          NaN                                          NaN
+Fixed rate payment frequency period-Leg 1                                      MNTH                                          NaN                                          NaN                                          NaN
+Floating rate payment frequency period-Leg 1                                    NaN                                         MNTH                                         MNTH                                         MNTH
+Fixed rate payment frequency period-Leg 2                                       NaN                                          NaN                                          NaN                                          NaN
+Floating rate payment frequency period-Leg 2                                    NaN                                          NaN                                          NaN                                          NaN
+Fixed rate payment frequency period multiplier-Leg 1                              3                                          NaN                                          NaN                                          NaN
+Floating rate payment frequency period multiplier-Leg 1                         NaN                                            1                                            1                                            1
+Fixed rate payment frequency period multiplier-Leg 2                            NaN                                          NaN                                          NaN                                          NaN
+Floating rate payment frequency period multiplier-Leg 2                         NaN                                          NaN                                          NaN                                          NaN
+Other payment type                                                             UFRO                                          NaN                                          NaN                                          NaN
+Other payment currency                                                          USD                                          NaN                                          NaN                                          NaN
+Settlement currency-Leg 1                                                       NaN                                          USD                                          USD                                          USD
+Settlement currency-Leg 2                                                       NaN                                          NaN                                          NaN                                          NaN
+Settlement location                                                             NaN                                          NaN                                          NaN                                          NaN
+Collateralisation category                                                      NaN                                          NaN                                          NaN                                          NaN
+Custom basket indicator                                                       false                                        false                                        false                                        false
+Index factor                                                                    NaN                                          NaN                                          NaN                                          NaN
+Underlier ID-Leg 1                                                     US21873SAC26                                    21882EAB4                                    21882EAB4                                    21882EAB4
+Underlier ID-Leg 2                                                              NaN                                          NaN                                          NaN                                          NaN
+Underlier ID source-Leg 1                                                      ISIN                                        CUSIP                                        CUSIP                                        CUSIP
+Underlying Asset Name                                                COREWEAVE;INC.  Coreweave Financing DDTL V 7/26 DDTL_334027  Coreweave Financing DDTL V 7/26 DDTL_334027  Coreweave Financing DDTL V 7/26 DDTL_334027
+Underlying asset subtype or underlying contract subtype-Leg 1                   NaN                                          NaN                                          NaN                                          NaN
+Underlying asset subtype or underlying contract subtype-Leg 2                   NaN                                          NaN                                          NaN                                          NaN
+Embedded Option type                                                            NaN                                          NaN                                          NaN                                          NaN
+Option Type                                                                     NaN                                          NaN                                          NaN                                          NaN
+Option Style                                                                    NaN                                          NaN                                          NaN                                          NaN
+Package indicator                                                             FALSE                                        FALSE                                        FALSE                                        FALSE
+Package transaction price                                                       NaN                                          NaN                                          NaN                                          NaN
+Package transaction price currency                                              NaN                                          NaN                                          NaN                                          NaN
+Package transaction price notation                                              NaN                                          NaN                                          NaN                                          NaN
+Package transaction spread                                                      NaN                                          NaN                                          NaN                                          NaN
+Package transaction spread currency                                             NaN                                          NaN                                          NaN                                          NaN
+Package transaction spread notation                                             NaN                                          NaN                                          NaN                                          NaN
+Physical delivery location-Leg 1                                                NaN                                          NaN                                          NaN                                          NaN
+Delivery Type                                                                   NaN                                          NaN                                          NaN                                          NaN
+Unique Product Identifier                                              QZ9FPF3STZ7Q                                 QZ7DJ6TKR76N                                 QZ7DJ6TKR76N                                 QZ7DJ6TKR76N
+UPI FISN                                                          NA/CDS Corp SN Sr                     NA/Cr Sw Oth Oth Corp Cs                     NA/Cr Sw Oth Oth Corp Cs                     NA/Cr Sw Oth Oth Corp Cs
+UPI Underlier Name                                                       SR NT 144A                                          NaN                                          NaN                                          NaN
 
 --- Equinix: 1 行 ---
-                                                                                  5985
+                                                                                  6734
 _file_date                                                                  2026-12-21
 Dissemination Identifier                                           7013815703000000501
 Original Dissemination Identifier                                                  NaN
@@ -239,29 +240,29 @@ Unique Product Identifier                                                 QZPVM7
 UPI FISN                                                       CR SWP/SN CDS CORP AUCT
 UPI Underlier Name                                                               SR NT
 
---- Oracle(all): 19 行 ---
-                                                                               530                   2923                  3388                  3450
-_file_date                                                               2026-12-29            2026-12-23            2026-12-23            2026-12-23
-Dissemination Identifier                                        7139793484000000101   7062127152000000101   7062127023000000101   7062132091000000101
-Original Dissemination Identifier                                               NaN                   NaN                   NaN   7062127023000000101
-Action type                                                                    NEWT                  NEWT                  NEWT                  TERM
-Event type                                                                     TRAD                  TRAD                  TRAD                  ETRM
-Event timestamp                                                2026-12-29T19:20:36Z  2026-12-23T19:25:06Z  2026-12-23T19:24:48Z  2026-12-23T19:26:28Z
+--- Oracle(all): 20 行 ---
+                                                                               176                   1279                  3672                  4137
+_file_date                                                               2026-12-30            2026-12-29            2026-12-23            2026-12-23
+Dissemination Identifier                                        7165129519000000201   7139793484000000101   7062127152000000101   7062127023000000101
+Original Dissemination Identifier                                               NaN                   NaN                   NaN                   NaN
+Action type                                                                    NEWT                  NEWT                  NEWT                  NEWT
+Event type                                                                     TRAD                  TRAD                  TRAD                  TRAD
+Event timestamp                                                2026-12-30T19:33:39Z  2026-12-29T19:20:36Z  2026-12-23T19:25:06Z  2026-12-23T19:24:48Z
 Amendment indicator                                                             NaN                   NaN                   NaN                   NaN
 Asset Class                                                                      CR                    CR                    CR                    CR
 Product name                                                                    NaN                   NaN                   NaN                   NaN
-Cleared                                                                           I                     N                     N                     N
+Cleared                                                                           I                     I                     N                     N
 Mandatory clearing indicator                                                    NaN                   NaN                   NaN                   NaN
-Execution Timestamp                                            2026-12-29T19:18:29Z  2026-12-23T19:25:06Z  2026-12-23T19:24:48Z  2026-12-23T19:24:48Z
-Effective Date                                                           2026-12-30            2026-12-08            2026-12-08            2026-12-08
-Expiration Date                                                          2029-06-20            2031-12-20            2031-12-20            2026-12-11
+Execution Timestamp                                            2026-12-30T19:33:39Z  2026-12-29T19:18:29Z  2026-12-23T19:25:06Z  2026-12-23T19:24:48Z
+Effective Date                                                           2026-12-31            2026-12-30            2026-12-08            2026-12-08
+Expiration Date                                                          2031-12-20            2029-06-20            2031-12-20            2031-12-20
 Maturity date of the underlier                                                  NaN                   NaN                   NaN                   NaN
-Non-standardized term indicator                                                 NaN                 FALSE                 FALSE                 FALSE
+Non-standardized term indicator                                                 NaN                   NaN                 FALSE                 FALSE
 Platform identifier                                                            BILT                  BILT                  BILT                  BILT
 Prime brokerage transaction indicator                                           NaN                   NaN                   NaN                   NaN
 Block trade election indicator                                                  NaN                   NaN                   NaN                   NaN
 Large notional off-facility swap election indicator                             NaN                   NaN                   NaN                   NaN
-Notional amount-Leg 1                                                     2,000,000            5,000,000+            5,000,000+            5,000,000+
+Notional amount-Leg 1                                                    5,000,000+             2,000,000            5,000,000+            5,000,000+
 Notional amount-Leg 2                                                           NaN                   NaN                   NaN                   NaN
 Notional currency-Leg 1                                                         USD                   USD                   USD                   USD
 Notional currency-Leg 2                                                         NaN                   NaN                   NaN                   NaN
@@ -314,7 +315,7 @@ Floating rate reset frequency period-leg 1                                      
 Floating rate reset frequency period-leg 2                                      NaN                   NaN                   NaN                   NaN
 Floating rate reset frequency period multiplier-leg 1                           NaN                   NaN                   NaN                   NaN
 Floating rate reset frequency period multiplier-leg 2                           NaN                   NaN                   NaN                   NaN
-Other payment amount                                                    75437.14474          579001.37000          579001.37000          579001.37000
+Other payment amount                                                   510064.49307           75437.14474          579001.37000          579001.37000
 Fixed rate payment frequency period-Leg 1                                      MNTH                  MNTH                  MNTH                  MNTH
 Floating rate payment frequency period-Leg 1                                    NaN                   NaN                   NaN                   NaN
 Fixed rate payment frequency period-Leg 2                                       NaN                   NaN                   NaN                   NaN
@@ -331,10 +332,10 @@ Settlement location                                                             
 Collateralisation category                                                      NaN                   NaN                   NaN                   NaN
 Custom basket indicator                                                       false                 false                 false                 false
 Index factor                                                                    NaN                   NaN                   NaN                   NaN
-Underlier ID-Leg 1                                                        6EC42LSN1             6EC42LAD6             6EC42LAD6             6EC42LAD6
+Underlier ID-Leg 1                                                     US68389XBN49             6EC42LSN1             6EC42LAD6             6EC42LAD6
 Underlier ID-Leg 2                                                              NaN                   NaN                   NaN                   NaN
-Underlier ID source-Leg 1                                                     REDID                 REDID                 REDID                 REDID
-Underlying Asset Name                                            ORACLE CORPORATION                   NaN                   NaN                   NaN
+Underlier ID source-Leg 1                                                      ISIN                 REDID                 REDID                 REDID
+Underlying Asset Name                                            ORACLE CORPORATION    ORACLE CORPORATION                   NaN                   NaN
 Underlying asset subtype or underlying contract subtype-Leg 1                   NaN                   NaN                   NaN                   NaN
 Underlying asset subtype or underlying contract subtype-Leg 2                   NaN                   NaN                   NaN                   NaN
 Embedded Option type                                                            NaN                   NaN                   NaN                   NaN
@@ -349,33 +350,33 @@ Package transaction spread currency                                             
 Package transaction spread notation                                             NaN                   NaN                   NaN                   NaN
 Physical delivery location-Leg 1                                                NaN                   NaN                   NaN                   NaN
 Delivery Type                                                                   NaN                   NaN                   NaN                   NaN
-Unique Product Identifier                                              QZ421PMCGR9T          QZ421PMCGR9T          QZ421PMCGR9T          QZ421PMCGR9T
+Unique Product Identifier                                              QZF4LWTFPQZC          QZ421PMCGR9T          QZ421PMCGR9T          QZ421PMCGR9T
 UPI FISN                                                          NA/CDS Corp SN Sr     NA/CDS Corp SN Sr     NA/CDS Corp SN Sr     NA/CDS Corp SN Sr
-UPI Underlier Name                                               ORACLE CORPORATION    ORACLE CORPORATION    ORACLE CORPORATION    ORACLE CORPORATION
+UPI Underlier Name                                                               NT    ORACLE CORPORATION    ORACLE CORPORATION    ORACLE CORPORATION
 
---- SoftBank: 13 行 ---
-                                                                               801                   1924                  2103                  3892
-_file_date                                                               2026-12-29            2026-12-24            2026-12-24            2026-12-22
-Dissemination Identifier                                        7120020841000000101   7065589250000000101   7065589252000000101   7020730664000000101
-Original Dissemination Identifier                               6948341694000000101                   NaN                   NaN                   NaN
-Action type                                                                    EROR                  NEWT                  NEWT                  NEWT
-Event type                                                                      NaN                  TRAD                  TRAD                  TRAD
-Event timestamp                                                2026-12-29T02:18:50Z  2026-12-24T01:43:45Z  2026-12-24T01:43:49Z  2026-12-22T01:55:51Z
-Amendment indicator                                                             NaN                   NaN                   NaN                   NaN
+--- SoftBank: 14 行 ---
+                                                                               166                   1550                  2673                  2852
+_file_date                                                               2026-12-30            2026-12-29            2026-12-24            2026-12-24
+Dissemination Identifier                                        7149138144000000101   7120020841000000101   7065589250000000101   7065589252000000101
+Original Dissemination Identifier                                               NaN   6948341694000000101                   NaN                   NaN
+Action type                                                                    NEWT                  EROR                  NEWT                  NEWT
+Event type                                                                     NOVA                   NaN                  TRAD                  TRAD
+Event timestamp                                                2026-12-30T08:55:22Z  2026-12-29T02:18:50Z  2026-12-24T01:43:45Z  2026-12-24T01:43:49Z
+Amendment indicator                                                           FALSE                   NaN                   NaN                   NaN
 Asset Class                                                                      CR                    CR                    CR                    CR
 Product name                                                                    NaN                   NaN                   NaN                   NaN
 Cleared                                                                           N                     N                     N                     N
 Mandatory clearing indicator                                                    NaN                   NaN                   NaN                   NaN
-Execution Timestamp                                            2026-12-17T03:04:57Z  2026-12-24T01:43:45Z  2026-12-24T01:43:49Z  2026-12-22T01:55:51Z
-Effective Date                                                           2026-12-18            2026-12-25            2026-12-25            2026-12-22
-Expiration Date                                                          2028-12-20            2033-12-20            2033-12-20            2028-12-20
+Execution Timestamp                                            2026-12-30T08:55:22Z  2026-12-17T03:04:57Z  2026-12-24T01:43:45Z  2026-12-24T01:43:49Z
+Effective Date                                                           2026-11-13            2026-12-18            2026-12-25            2026-12-25
+Expiration Date                                                          2031-12-20            2028-12-20            2033-12-20            2033-12-20
 Maturity date of the underlier                                                  NaN                   NaN                   NaN                   NaN
 Non-standardized term indicator                                               FALSE                 FALSE                 FALSE                 FALSE
-Platform identifier                                                            BILT                  BILT                  BILT                  TSAD
+Platform identifier                                                            BILT                  BILT                  BILT                  BILT
 Prime brokerage transaction indicator                                           NaN                   NaN                   NaN                   NaN
 Block trade election indicator                                                  NaN                   NaN                   NaN                   NaN
 Large notional off-facility swap election indicator                             NaN                   NaN                   NaN                   NaN
-Notional amount-Leg 1                                                  813,669,650+           110,000,000           110,000,000           250,000,000
+Notional amount-Leg 1                                                   500,000,000          813,669,650+           110,000,000           110,000,000
 Notional amount-Leg 2                                                           NaN                   NaN                   NaN                   NaN
 Notional currency-Leg 1                                                         JPY                   JPY                   JPY                   JPY
 Notional currency-Leg 2                                                         NaN                   NaN                   NaN                   NaN
@@ -408,7 +409,7 @@ Option Premium Amount                                                           
 Option Premium Currency                                                         NaN                   NaN                   NaN                   NaN
 Price                                                                           NaN                   NaN                   NaN                   NaN
 Price unit of measure                                                           NaN                   NaN                   NaN                   NaN
-Spread-Leg 1                                                                    NaN                   NaN                   NaN                   NaN
+Spread-Leg 1                                                                 0.0465                   NaN                   NaN                   NaN
 Spread-Leg 2                                                                    NaN                   NaN                   NaN                   NaN
 Spread currency-Leg 1                                                           NaN                   NaN                   NaN                   NaN
 Spread currency-Leg 2                                                           NaN                   NaN                   NaN                   NaN
@@ -417,7 +418,7 @@ Strike price currency/currency pair                                             
 Post-priced swap indicator                                                    false                 false                 false                 false
 Price currency                                                                  NaN                   NaN                   NaN                   NaN
 Price notation                                                                  NaN                   NaN                   NaN                   NaN
-Spread notation-Leg 1                                                           NaN                   NaN                   NaN                   NaN
+Spread notation-Leg 1                                                             3                   NaN                   NaN                   NaN
 Spread notation-Leg 2                                                           NaN                   NaN                   NaN                   NaN
 Strike price notation                                                           NaN                   NaN                   NaN                   NaN
 Fixed rate day count convention-leg 1                                          A004                  A004                  A004                  A004
@@ -428,7 +429,7 @@ Floating rate reset frequency period-leg 1                                      
 Floating rate reset frequency period-leg 2                                      NaN                   NaN                   NaN                   NaN
 Floating rate reset frequency period multiplier-leg 1                           NaN                   NaN                   NaN                   NaN
 Floating rate reset frequency period multiplier-leg 2                           NaN                   NaN                   NaN                   NaN
-Other payment amount                                                 93407335.62582        23101888.77084        23101888.77084        19678181.00000
+Other payment amount                                                            NaN        93407335.62582        23101888.77084        23101888.77084
 Fixed rate payment frequency period-Leg 1                                      MNTH                  MNTH                  MNTH                  MNTH
 Floating rate payment frequency period-Leg 1                                    NaN                   NaN                   NaN                   NaN
 Fixed rate payment frequency period-Leg 2                                       NaN                   NaN                   NaN                   NaN
@@ -437,18 +438,18 @@ Fixed rate payment frequency period multiplier-Leg 1                            
 Floating rate payment frequency period multiplier-Leg 1                         NaN                   NaN                   NaN                   NaN
 Fixed rate payment frequency period multiplier-Leg 2                            NaN                   NaN                   NaN                   NaN
 Floating rate payment frequency period multiplier-Leg 2                         NaN                   NaN                   NaN                   NaN
-Other payment type                                                             UFRO                  UFRO                  UFRO                  UFRO
-Other payment currency                                                          JPY                   JPY                   JPY                   JPY
+Other payment type                                                              NaN                  UFRO                  UFRO                  UFRO
+Other payment currency                                                          NaN                   JPY                   JPY                   JPY
 Settlement currency-Leg 1                                                       NaN                   NaN                   NaN                   NaN
 Settlement currency-Leg 2                                                       NaN                   NaN                   NaN                   NaN
 Settlement location                                                             NaN                   NaN                   NaN                   NaN
 Collateralisation category                                                      NaN                   NaN                   NaN                   NaN
 Custom basket indicator                                                       false                 false                 false                 false
 Index factor                                                                    NaN                   NaN                   NaN                   NaN
-Underlier ID-Leg 1                                                     JP343610ANC5          JP343610ANC5          JP343610ANC5             JQCEFXAH4
+Underlier ID-Leg 1                                                           JQCEFX          JP343610ANC5          JP343610ANC5          JP343610ANC5
 Underlier ID-Leg 2                                                              NaN                   NaN                   NaN                   NaN
-Underlier ID source-Leg 1                                                      ISIN                  ISIN                  ISIN                 REDID
-Underlying Asset Name                                          SoftBank Group Corp.  SoftBank Group Corp.  SoftBank Group Corp.                   NaN
+Underlier ID source-Leg 1                                                     REDID                  ISIN                  ISIN                  ISIN
+Underlying Asset Name                                          SoftBank Group Corp.  SoftBank Group Corp.  SoftBank Group Corp.  SoftBank Group Corp.
 Underlying asset subtype or underlying contract subtype-Leg 1                   NaN                   NaN                   NaN                   NaN
 Underlying asset subtype or underlying contract subtype-Leg 2                   NaN                   NaN                   NaN                   NaN
 Embedded Option type                                                            NaN                   NaN                   NaN                   NaN
@@ -463,73 +464,74 @@ Package transaction spread currency                                             
 Package transaction spread notation                                             NaN                   NaN                   NaN                   NaN
 Physical delivery location-Leg 1                                                NaN                   NaN                   NaN                   NaN
 Delivery Type                                                                   NaN                   NaN                   NaN                   NaN
-Unique Product Identifier                                              QZZDG3CKRN35          QZZDG3CKRN35          QZZDG3CKRN35          QZL9G5L0JRBP
+Unique Product Identifier                                              QZJVVZ8NTH6L          QZZDG3CKRN35          QZZDG3CKRN35          QZZDG3CKRN35
 UPI FISN                                                          NA/CDS Corp SN Sr     NA/CDS Corp SN Sr     NA/CDS Corp SN Sr     NA/CDS Corp SN Sr
-UPI Underlier Name                                                             BOND                  BOND                  BOND  SOFTBANK GROUP CORP.
+UPI Underlier Name                                                             BOND                  BOND                  BOND                  BOND
 
 --- CDX HY: 0 行 ---
 
 よく出る銘柄名（上位60）:
 CR |  |  |  | 549300CAZKPF4HKMPX17 |  | LEI |  |  |  | QZZQVCGGM5HF | NA/CDS Corp SN Jr | PETROLEOS MEXICANOS EPE                                    68
-CR |  |  |  | US26658NAW92 |  | ISIN |  |  |  | QZ0GH5RGFCF9 | NA/CDS Corp SN | No name obtainable                                                   40
-CR |  |  |  | 58518UAB2 |  | CUSIP | Meh 7/25 TL_325638 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                            36
+CR |  |  |  | US26658NAW92 |  | ISIN |  |  |  | QZ0GH5RGFCF9 | NA/CDS Corp SN | No name obtainable                                                   46
+CR |  |  |  | 58518UAB2 |  | CUSIP | Meh 7/25 TL_325638 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                            42
+CR |  |  |  | 855031AU4 |  | CUSIP | Staples 5/24 TLB_312005 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                       35
+CR |  |  |  | 45567YAN5 |  | CUSIP | Internet Brands 4/23 T/L_302571 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                               35
 CR |  |  |  | 027A8AAF3 |  | REDID | AMERICAN ELECTRIC POWER COMPANY;INC. |  |  | QZBPPFQ24DN5 | NA/CDS Corp SN Sr | SR NT SER H                     35
-CR |  |  |  | 45567YAN5 |  | CUSIP | Internet Brands 4/23 T/L_302571 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                               30
-CR |  |  |  | 855031AU4 |  | CUSIP | Staples 5/24 TLB_312005 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                       30
+CR |  |  |  | US75419XAC83 |  | ISIN |  |  |  | QZQVRJX9L596 | NA/CDS Corp SN | No name obtainable                                                   32
+CR |  |  |  |  |  |  |  |  |  | QZRR0D5S3SHF | NA/CDS Corp Basket | Basket                                                                           31
+CR |  |  |  | 75008UAD9 |  | CUSIP | Rackspace Hosting 3/24 (Exchange) FLSO TL_310382 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |              30
 CR |  |  |  | ZM1000007642 |  | ISIN |  |  |  | QZ59BTX2JSB8 | NA/CDS Corp SN | No name obtainable                                                   30
-CR |  |  |  |  |  |  |  |  |  | QZRR0D5S3SHF | NA/CDS Corp Basket | Basket                                                                           28
-CR |  |  |  | US75419XAC83 |  | ISIN |  |  |  | QZQVRJX9L596 | NA/CDS Corp SN | No name obtainable                                                   28
-CR |  |  |  | 75008UAD9 |  | CUSIP | Rackspace Hosting 3/24 (Exchange) FLSO TL_310382 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |              26
-CR |  |  |  | 36173YAB6 |  | CUSIP | Guggenheim Partners 11/24 TLB_318245 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                          25
+CR |  |  |  | L9308UAU4 |  | CUSIP | Travelport 9/20 Superpriority TL_283236 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                       28
+CR |  |  |  | 36173YAB6 |  | CUSIP | Guggenheim Partners 11/24 TLB_318245 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                          27
 CR |  |  |  | 0C4291AG9 |  | REDID | ALTRIA GROUP;INC. |  |  | QZPLCN6MXBV2 | NA/CDS Corp SN Sr | GTD NT                                             25
 CR |  |  |  |  |  |  |  |  |  | QZPZQ7TNBXX7 | NA/CDS Corp Basket | Basket                                                                           25
-CR |  |  |  | L9308UAU4 |  | CUSIP | Travelport 9/20 Superpriority TL_283236 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                       24
+CR |  |  |  | US00488PAV76 |  | ISIN |  |  |  | QZG81G14DD8J | NA/CDS Corp SN | No name obtainable                                                   24
+CR |  |  |  | 92941PAE3 |  | CUSIP | Weight Watchers 6/25 Take Back TL_323816 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                      24
 CR |  |  |  | 7I8789AE3 |  | REDID | PFIZER INC. |  |  | QZLLCTSMKX3H | NA/CDS Corp SN Sr | NT                                                       24
-CR |  |  |  | US00488PAV76 |  | ISIN |  |  |  | QZG81G14DD8J | NA/CDS Corp SN | No name obtainable                                                   22
+CR |  |  |  | 72431HAD2 |  | CUSIP | Ply Gem/Pisces Midco/Cornerstone Building 3/21 T/L_287148 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |     23
 CR |  |  |  | 897ECJAA9 |  | REDID | SEMPRA |  |  | QZCC9P2L27ZB | NA/CDS Corp SN Sr | NT                                                            22
-CR |  |  |  | 92941PAE3 |  | CUSIP | Weight Watchers 6/25 Take Back TL_323816 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                      21
+CR |  |  |  | 75025KAK4 |  | CUSIP | RCN Cable/Astound Broadband 6/25 PIK First Out TL_324029 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |      21
+CR |  |  |  | 55303BAD5 |  | CUSIP | Internet Brands (2/21) 2nd Lien T/L_286063 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                    21
+CR |  |  |  |  |  |  | AMC ENTERTAINMENT (10/26) 2ND LIEN_00079137 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                 21
+CR |  |  |  | 37959JAG6 |  | CUSIP | Global Tel Link 7/24 TL_313873 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                21
+CR |  |  |  | Y7000CAB7 |  | CUSIP | Oravel Stays/OYO 12/24 TLB_319270 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                             21
+CR |  |  |  | 00164CAF2 |  | CUSIP | AMC Entertainment 9/26 TLB_335097 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                             21
+CR |  |  |  | 21031HAC5 |  | CUSIP | Constant Contact T/L (2/21)_286747 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                            21
+CR |  |  |  | 50183CAC1 |  | CUSIP | Liberty Latin T/L B (3/21)_287118 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                             21
+CR |  |  |  |  |  |  | SAKS Global 6/26 Exit TL_333222 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                             21
 CR |  |  |  | 20786NAC1 |  | CUSIP | Connectwise 9/21 T/L B_292681 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                 21
 CR |  |  |  | CL0002668839 |  | ISIN | TGR/0.00 TBD BTU 104LIR |  |  | QZVTQZ974THN | NA/CDS Corp SN | BONO TGR EN UF                                21
 CR |  |  |  | ZM1000006818 |  | ISIN |  |  |  | QZ7VKZ6DM69K | NA/CDS Corp SN | REGISTEREDGOVTBONDS                                                  21
 CR |  |  |  | ZM1000007170 |  | ISIN |  |  |  | QZM9QX4149F6 | NA/CDS Corp SN | REGISTEREDGOVTBONDS                                                  21
 CR |  |  |  | US91087BAM28 |  | ISIN | UNITED MEXICAN STATES |  |  | QZLLPC7HGHG0 | NA/CDS Sov SN Sr | GLOBAL NT                                     21
 CR |  |  |  | ZM1000007535 |  | ISIN |  |  |  | QZH5P2J83GBH | NA/CDS Corp SN | REGISTEREDGOVTBONDS                                                  21
-CR |  |  |  | 72431HAD2 |  | CUSIP | Ply Gem/Pisces Midco/Cornerstone Building 3/21 T/L_287148 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |     20
 CR |  |  |  | ZM1000005075 |  | ISIN |  |  |  | QZNJX09K687F | NA/CDS Corp SN | REGISTEREDGOVTBONDS                                                  20
 CR |  |  |  | ZM1000007659 |  | ISIN |  |  |  | QZDH4C9ZWL61 | NA/CDS Corp SN | No name obtainable                                                   20
-CR |  |  |  | 50183CAC1 |  | CUSIP | Liberty Latin T/L B (3/21)_287118 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                             18
-CR |  |  |  | Y7000CAB7 |  | CUSIP | Oravel Stays/OYO 12/24 TLB_319270 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                             18
-CR |  |  |  |  |  |  | AMC ENTERTAINMENT (10/26) 2ND LIEN_00079137 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                 18
-CR |  |  |  | 00164CAF2 |  | CUSIP | AMC Entertainment 9/26 TLB_335097 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                             18
-CR |  |  |  | 75025KAK4 |  | CUSIP | RCN Cable/Astound Broadband 6/25 PIK First Out TL_324029 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |      18
-CR |  |  |  | 04206KAB5 |  | CUSIP | Alro Steel 9/26 TLB_335062 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                    18
+CR |  |  |  | 04206KAB5 |  | CUSIP | Alro Steel 9/26 TLB_335062 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                    19
+CR |  |  |  |  |  |  |  |  |  | QZ17LZJH5TTG | NA/CDS Corp SN | TRANCHE # TR 00578 VAR DTD 02/05/2021                                                19
+CR |  |  |  | US84615QAC78 |  | ISIN | SPACE EXPLORATION TECHNOLOGIES CORP. |  |  | QZRCTMLN0P9X | NA/CDS Corp SN Sr | SR NT 144A                    18
+CR |  |  |  | US03765VAQ32 |  | ISIN |  |  |  | QZD13SDDCJ2S | NA/CDS Corp SN | No name obtainable                                                   18
 CR |  | 2031-12-20 |  | XS2937307929 |  | ISIN | XS2937307929 |  |  | QZQWL8QTK7LV | NA/CDS Corp SN Sr | MEDIUM TERM NOTES EUR 3.3750 S.STLA009      18
-CR |  |  |  |  |  |  | SAKS Global 6/26 Exit TL_333222 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                             18
-CR |  |  |  | 37959JAG6 |  | CUSIP | Global Tel Link 7/24 TL_313873 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                18
-CR |  |  |  | 21031HAC5 |  | CUSIP | Constant Contact T/L (2/21)_286747 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                            18
-CR |  |  |  | 55303BAD5 |  | CUSIP | Internet Brands (2/21) 2nd Lien T/L_286063 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                    18
 CR |  |  |  | XS3072393450 |  | ISIN |  |  |  | QZ7BJW7H6HD5 | NA/CDS Corp SN | CONVERTIBLE USD 1.7500 REGS/CONV                                     18
-CR |  |  |  |  |  |  |  |  |  | QZ17LZJH5TTG | NA/CDS Corp SN | TRANCHE # TR 00578 VAR DTD 02/05/2021                                                17
-CR |  |  |  | US03765VAQ32 |  | ISIN |  |  |  | QZD13SDDCJ2S | NA/CDS Corp SN | No name obtainable                                                   17
+CR |  |  |  | 1AE857AU8 |  | REDID | REPUBLIC OF COLOMBIA |  |  | QZWRFZJK4BVQ | NA/CDS Sov SN Sr | GLOBAL BD                                        17
+CR |  |  |  | 02932JAP2 |  | CUSIP | American Rock Salt 5/21 T/L_288717 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                            16
+CR |  |  |  | US12718FAL85 |  | ISIN |  |  |  | QZZSJPGF28GV | NA/CDS Corp SN | No name obtainable                                                   16
 CR |  |  |  | GB |  | LEI |  |  |  | QZG3DJT43TJG | NA/CDS Corp SN | No name obtainable                                                              16
 CR |  |  |  | 9A456TAH7 |  | REDID | UNITEDHEALTH GROUP INCORPORATED |  |  | QZ7B8CP85LGH | NA/CDS Corp SN Sr | NT                                   16
 CR |  |  |  |  |  |  |  |  |  | QZG3DJT43TJG | NA/CDS Corp SN | No name obtainable                                                                   16
+CR |  |  |  | 71360HAB3 |  | CUSIP | Peraton (Magnolia) 2/21 T/L B_286227 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                          15
+CR |  |  |  | GMB517AE5 |  | REDID |  |  |  | QZNT9V8LR9TF | NA/CDS Corp SN Sr | NEXT PLC                                                            15
+CR |  |  |  | 86602KAJ5 |  | CUSIP | Summit Behavioral 8/25 Second Out TL_326048 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                   15
+CR |  |  |  | 88145LAF1 |  | CUSIP | Terrier Media/Cox Media 11/24 TLB2_317490 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                     15
+CR |  |  |  | US43162TAW09 |  | ISIN |  |  |  | QZJ3RK4ZM43L | NA/CDS Corp SN | No name obtainable                                                   15
 CR |  |  |  | 3D177OAF0 |  | REDID | EXELON CORPORATION |  |  | QZBS312BDL00 | NA/CDS Corp SN Sr | NT                                                15
 CR |  |  |  | 115CCB |  | REDID | Federative Republic of Brazil |  |  | QZ3Z70TJV7C7 | NA/CDS Sov SN Sr | GLOBAL BD                                  15
 CR |  | 2027-03-31 |  | USU2285XAG17 |  | ISIN | USU2285XAG17 |  |  | QZBHRDR57ZVF | NA/CDS Corp SN Sr | SR GTD NT REG S                             15
 CR |  |  |  | US706451BG56 |  | ISIN |  |  |  | QZZQVCGGM5HF | NA/CDS Corp SN Jr | PETROLEOS MEXICANOS EPE                                           15
-CR |  | 2031-12-20 |  | US900123AL40 |  | ISIN | US900123AL40 |  |  | QZ2V0X1JNP4P | NA/CDS Sov SN Sr | SR GLOBAL NT                                 14
-CR |  |  |  | US12718FAL85 |  | ISIN |  |  |  | QZZSJPGF28GV | NA/CDS Corp SN | No name obtainable                                                   14
-CR |  |  |  | ZM1000007782 |  | ISIN |  |  |  | QZ195TF37HX7 | NA/CDS Corp SN | No name obtainable                                                   14
-CR |  |  |  | 86602KAJ5 |  | CUSIP | Summit Behavioral 8/25 Second Out TL_326048 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                   13
-CR |  |  |  | US43162TAW09 |  | ISIN |  |  |  | QZJ3RK4ZM43L | NA/CDS Corp SN | No name obtainable                                                   13
-CR |  |  |  | US84615QAC78 |  | ISIN | SPACE EXPLORATION TECHNOLOGIES CORP. |  |  | QZRCTMLN0P9X | NA/CDS Corp SN Sr | SR NT 144A                    13
-CR |  |  |  | 71360HAB3 |  | CUSIP | Peraton (Magnolia) 2/21 T/L B_286227 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                          13
-CR |  |  |  | 88145LAF1 |  | CUSIP | Terrier Media/Cox Media 11/24 TLB2_317490 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                     13
-CR |  |  |  | 1C1134AC2 |  | REDID | BRISTOL-MYERS SQUIBB COMPANY |  |  | QZ30TWXFFV7Q | NA/CDS Corp SN Sr | DEB DTD 11/15/1996                      13
-CR |  |  |  | 0H8994AG3 |  | REDID | BAXTER INTERNATIONAL INC. |  |  | QZ6VH2K21MTC | NA/CDS Corp SN Sr | SR NT                                      13
-CR |  |  |  | NGFG19203827 |  | ISIN |  |  |  | QZFBVX0ZB8XC | NA/CDS Corp SN | 15.45% FGN JUN 2038                                                  13
-CR |  |  |  | 1B3634 |  | REDID | Boyd Gaming Corporation |  |  | QZTXN630R840 | NA/CDS Corp SN Sub | SR SUB NT                                      13
+CR |  |  |  | 87817JAJ7 |  | CUSIP | Team Health 1/26 TLB_330367 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                                   14
+CR |  |  |  | 69902BAB5 |  | CUSIP | Patterson Companies 4/25 TL_325266 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                            14
+CR |  |  |  | 45115DAC2 |  | CUSIP | Instructure/Icon Parent 8/25 TL_325604 |  |  | QZ7DJ6TKR76N | NA/Cr Sw Oth Oth Corp Cs |                        14
+  + CFTC 2026-12-30: 0.0 MB
   + CFTC 2026-12-29: 0.0 MB
   + CFTC 2026-12-28: 0.0 MB
   + CFTC 2026-12-25: 0.0 MB
@@ -538,7 +540,7 @@ CR |  |  |  | 1B3634 |  | REDID | Boyd Gaming Corporation |  |  | QZTXN630R840 |
   + CFTC 2026-12-22: 0.0 MB
   + CFTC 2026-12-21: 0.1 MB
 
-===== CFTC 直近7営業日 (4230 行) =====
+===== CFTC 直近8営業日 (5039 行) =====
 列名: ['_file_date', 'Dissemination Identifier', 'Original Dissemination Identifier', 'Action type', 'Event type', 'Event timestamp', 'Amendment indicator', 'Asset Class', 'Product name', 'Cleared', 'Mandatory clearing indicator', 'Execution Timestamp', 'Effective Date', 'Expiration Date', 'Maturity date of the underlier', 'Non-standardized term indicator', 'Platform identifier', 'Prime brokerage transaction indicator', 'Block trade election indicator', 'Large notional off-facility swap election indicator', 'Notional amount-Leg 1', 'Notional amount-Leg 2', 'Notional currency-Leg 1', 'Notional currency-Leg 2', 'Notional quantity-Leg 1', 'Notional quantity-Leg 2', 'Total notional quantity-Leg 1', 'Total notional quantity-Leg 2', 'Quantity frequency multiplier-Leg 1', 'Quantity frequency multiplier-Leg 2', 'Quantity unit of measure-Leg 1', 'Quantity unit of measure-Leg 2', 'Quantity frequency-Leg 1', 'Quantity frequency-Leg 2', 'Notional amount in effect on associated effective date-Leg 1', 'Notional amount in effect on associated effective date-Leg 2', 'Effective date of the notional amount-Leg 1', 'Effective date of the notional amount-Leg 2', 'End date of the notional amount-Leg 1', 'End date of the notional amount-Leg 2', 'Call amount', 'Call currency', 'Put amount', 'Put currency', 'Exchange rate', 'Exchange rate basis', 'First exercise date', 'Fixed rate-Leg 1', 'Fixed rate-Leg 2', 'Option Premium Amount', 'Option Premium Currency', 'Price', 'Price unit of measure', 'Spread-Leg 1', 'Spread-Leg 2', 'Spread currency-Leg 1', 'Spread currency-Leg 2', 'Strike Price', 'Strike price currency/currency pair', 'Post-priced swap indicator', 'Price currency', 'Price notation', 'Spread notation-Leg 1', 'Spread notation-Leg 2', 'Strike price notation', 'Fixed rate day count convention-leg 1', 'Fixed rate day count convention-leg 2', 'Floating rate day count convention-leg 1', 'Floating rate day count convention-leg 2', 'Floating rate reset frequency period-leg 1', 'Floating rate reset frequency period-leg 2', 'Floating rate reset frequency period multiplier-leg 1', 'Floating rate reset frequency period multiplier-leg 2', 'Other payment amount', 'Fixed rate payment frequency period-Leg 1', 'Floating rate payment frequency period-Leg 1', 'Fixed rate payment frequency period-Leg 2', 'Floating rate payment frequency period-Leg 2', 'Fixed rate payment frequency period multiplier-Leg 1', 'Floating rate payment frequency period multiplier-Leg 1', 'Fixed rate payment frequency period multiplier-Leg 2', 'Floating rate payment frequency period multiplier-Leg 2', 'Other payment type', 'Other payment currency', 'Settlement currency-Leg 1', 'Settlement currency-Leg 2', 'Settlement location', 'Collateralisation category', 'Custom basket indicator', 'Index factor', 'Underlier ID-Leg 1', 'Underlier ID-Leg 2', 'Underlier ID source-Leg 1', 'Underlying Asset Name', 'Underlying asset subtype or underlying contract subtype-Leg 1', 'Underlying asset subtype or underlying contract subtype-Leg 2', 'Embedded Option type', 'Option Type', 'Option Style', 'Package indicator', 'Package transaction price', 'Package transaction price currency', 'Package transaction price notation', 'Package transaction spread', 'Package transaction spread currency', 'Package transaction spread notation', 'Physical delivery location-Leg 1', 'Delivery Type', 'Unique Product Identifier', 'UPI FISN', 'UPI Underlier Name']
 
 銘柄名の列として使っている列: ['Asset Class', 'Product name', 'Maturity date of the underlier', 'Index factor', 'Underlier ID-Leg 1', 'Underlier ID-Leg 2', 'Underlier ID source-Leg 1', 'Underlying Asset Name', 'Underlying asset subtype or underlying contract subtype-Leg 1', 'Underlying asset subtype or underlying contract subtype-Leg 2', 'Unique Product Identifier', 'UPI FISN', 'UPI Underlier Name']
@@ -551,29 +553,29 @@ CR |  |  |  | 1B3634 |  | REDID | Boyd Gaming Corporation |  |  | QZTXN630R840 |
 
 --- SoftBank: 0 行 ---
 
---- CDX HY: 1220 行 ---
-                                                                                  0                     2                     5                     7
-_file_date                                                               2026-12-29            2026-12-29            2026-12-29            2026-12-29
-Dissemination Identifier                                        7140503987000000101   7140259853000000101   7140427827000000101   7140447263000000101
+--- CDX HY: 1449 行 ---
+                                                                                 9                     10                    14                    18
+_file_date                                                               2026-12-30            2026-12-30            2026-12-30            2026-12-30
+Dissemination Identifier                                        7161133254000000101   7164400276000000101   7161043128000000101   7161059589000000201
 Original Dissemination Identifier                                               NaN                   NaN                   NaN                   NaN
 Action type                                                                    NEWT                  NEWT                  NEWT                  NEWT
 Event type                                                                     TRAD                  TRAD                  TRAD                  TRAD
-Event timestamp                                                2026-12-29T21:13:32Z  2026-12-29T20:01:00Z  2026-12-29T20:50:42Z  2026-12-29T20:58:22Z
+Event timestamp                                                2026-12-30T16:25:58Z  2026-12-30T19:17:36Z  2026-12-30T15:27:36Z  2026-12-30T15:36:24Z
 Amendment indicator                                                             NaN                   NaN                   NaN                   NaN
 Asset Class                                                                      CR                    CR                    CR                    CR
 Product name                                                                    NaN                   NaN                   NaN                   NaN
 Cleared                                                                           I                     I                     I                     I
-Mandatory clearing indicator                                                   TRUE                  TRUE                  TRUE                  TRUE
-Execution Timestamp                                            2026-12-29T21:13:32Z  2026-12-29T20:01:00Z  2026-12-29T20:50:42Z  2026-12-29T20:58:22Z
-Effective Date                                                           2026-12-30            2026-12-30            2026-12-30            2026-12-30
-Expiration Date                                                          2031-06-20            2031-12-20            2031-12-20            2031-12-20
+Mandatory clearing indicator                                                   TRUE                 FALSE                  TRUE                  TRUE
+Execution Timestamp                                            2026-12-30T16:25:58Z  2026-12-30T19:17:36Z  2026-12-30T15:27:36Z  2026-12-30T15:36:24Z
+Effective Date                                                           2026-12-31            2026-12-31            2026-12-31            2026-12-31
+Expiration Date                                                          2031-12-20            2031-12-20            2031-12-20            2031-12-20
 Maturity date of the underlier                                                  NaN                   NaN                   NaN                   NaN
-Non-standardized term indicator                                               FALSE                 FALSE                 FALSE                 FALSE
-Platform identifier                                                            BBSF                  BBSF                  BBSF                  BBSF
+Non-standardized term indicator                                               FALSE                   NaN                 FALSE                 FALSE
+Platform identifier                                                            BBSF                  TWSF                  BBSF                  BBSF
 Prime brokerage transaction indicator                                         FALSE                 FALSE                 FALSE                 FALSE
-Block trade election indicator                                                FALSE                 FALSE                 FALSE                 FALSE
+Block trade election indicator                                                FALSE                  TRUE                 FALSE                 FALSE
 Large notional off-facility swap election indicator                             NaN                   NaN                   NaN                   NaN
-Notional amount-Leg 1                                                     1,000,000            41,000,000            10,000,000            20,000,000
+Notional amount-Leg 1                                                    30,000,000            65,000,000                32,000            23,000,000
 Notional amount-Leg 2                                                           NaN                   NaN                   NaN                   NaN
 Notional currency-Leg 1                                                         USD                   USD                   USD                   USD
 Notional currency-Leg 2                                                         NaN                   NaN                   NaN                   NaN
@@ -606,7 +608,7 @@ Option Premium Amount                                                           
 Option Premium Currency                                                         NaN                   NaN                   NaN                   NaN
 Price                                                                           NaN                   NaN                   NaN                   NaN
 Price unit of measure                                                           NaN                   NaN                   NaN                   NaN
-Spread-Leg 1                                                             0.01056144            0.01059488            0.01059177            0.01059234
+Spread-Leg 1                                                                0.01058              0.010571            0.01058837            0.01058703
 Spread-Leg 2                                                                    NaN                   NaN                   NaN                   NaN
 Spread currency-Leg 1                                                           NaN                   NaN                   NaN                   NaN
 Spread currency-Leg 2                                                           NaN                   NaN                   NaN                   NaN
@@ -626,7 +628,7 @@ Floating rate reset frequency period-leg 1                                      
 Floating rate reset frequency period-leg 2                                      NaN                   NaN                   NaN                   NaN
 Floating rate reset frequency period multiplier-leg 1                           NaN                   NaN                   NaN                   NaN
 Floating rate reset frequency period multiplier-leg 2                           NaN                   NaN                   NaN                   NaN
-Other payment amount                                                    56246.06227         2490265.38574          604270.00000         1209680.00000
+Other payment amount                                                  1781666.67000         3801777.78000            1927.22816         1382113.44000
 Fixed rate payment frequency period-Leg 1                                      MNTH                  MNTH                  MNTH                  MNTH
 Floating rate payment frequency period-Leg 1                                    NaN                   NaN                   NaN                   NaN
 Fixed rate payment frequency period-Leg 2                                       NaN                   NaN                   NaN                   NaN
@@ -642,7 +644,7 @@ Settlement currency-Leg 2                                                       
 Settlement location                                                             NaN                   NaN                   NaN                   NaN
 Collateralisation category                                                      NaN                   NaN                   NaN                   NaN
 Custom basket indicator                                                       false                 false                 false                 false
-Index factor                                                                   0.98                     1                     1                     1
+Index factor                                                                      1                     1                     1                     1
 Underlier ID-Leg 1                                                              NaN                   NaN                   NaN                   NaN
 Underlier ID-Leg 2                                                              NaN                   NaN                   NaN                   NaN
 Underlier ID source-Leg 1                                                       NaN                   NaN                   NaN                   NaN
@@ -661,68 +663,68 @@ Package transaction spread currency                                             
 Package transaction spread notation                                             NaN                   NaN                   NaN                   NaN
 Physical delivery location-Leg 1                                                NaN                   NaN                   NaN                   NaN
 Delivery Type                                                                   NaN                   NaN                   NaN                   NaN
-Unique Product Identifier                                              QZNKTC8Z3Q57          QZ2L0QNGK22T          QZ2L0QNGK22T          QZ2L0QNGK22T
+Unique Product Identifier                                              QZ2L0QNGK22T          QZ2L0QNGK22T          QZ2L0QNGK22T          QZ2L0QNGK22T
 UPI FISN                                                            NA/CDS Corp Idx       NA/CDS Corp Idx       NA/CDS Corp Idx       NA/CDS Corp Idx
 UPI Underlier Name                                                        CDX.NA.HY             CDX.NA.HY             CDX.NA.HY             CDX.NA.HY
 
 よく出る銘柄名（上位60）:
-CR |  |  | 1 |  |  |  |  |  |  | QZ2L0QNGK22T | NA/CDS Corp Idx | CDX.NA.HY                                             1102
-CR |  |  | 1 |  |  |  |  |  |  | QZF219WN0Z0K | NA/CDS Corp Idx | CDX.NA.IG                                              901
-CR |  |  | 1 |  |  |  |  |  |  | QZDH942SZXKG | NA/CDS Corp Idx | ITRAXX EUROPE                                          461
-CR |  |  | 1 |  |  |  |  |  |  | QZNZNCB401PM | NA/CDS Corp Idx | ITRAXX EUROPE CROSSOVER                                444
-CR |  |  | 1 |  |  |  |  |  |  | QZNCGS7C7KD3 | NA/CDS Corp Idx | CDX.EM                                                 120
-CR |  | 2031-12-20 |  |  |  |  |  |  |  | QZQQK6ZRQSSR | NA/CDS Idx Swt | NA/CDS Corp Idx                                 64
-CR |  |  | 1 |  |  |  |  |  |  | QZLWWFCZLWD0 | NA/CDS Corp Idx | ITRAXX EUROPE SENIOR FINANCIALS                         45
-CR |  |  | 0.98 |  |  |  |  |  |  | QZNKTC8Z3Q57 | NA/CDS Corp Idx | CDX.NA.HY                                            38
+CR |  |  | 1 |  |  |  |  |  |  | QZ2L0QNGK22T | NA/CDS Corp Idx | CDX.NA.HY                                             1318
+CR |  |  | 1 |  |  |  |  |  |  | QZF219WN0Z0K | NA/CDS Corp Idx | CDX.NA.IG                                             1072
+CR |  |  | 1 |  |  |  |  |  |  | QZNZNCB401PM | NA/CDS Corp Idx | ITRAXX EUROPE CROSSOVER                                565
+CR |  |  | 1 |  |  |  |  |  |  | QZDH942SZXKG | NA/CDS Corp Idx | ITRAXX EUROPE                                          552
+CR |  |  | 1 |  |  |  |  |  |  | QZNCGS7C7KD3 | NA/CDS Corp Idx | CDX.EM                                                 148
+CR |  | 2031-12-20 |  |  |  |  |  |  |  | QZQQK6ZRQSSR | NA/CDS Idx Swt | NA/CDS Corp Idx                                 70
+CR |  |  | 1 |  |  |  |  |  |  | QZLWWFCZLWD0 | NA/CDS Corp Idx | ITRAXX EUROPE SENIOR FINANCIALS                         55
+CR |  |  | 0.98 |  |  |  |  |  |  | QZNKTC8Z3Q57 | NA/CDS Corp Idx | CDX.NA.HY                                            45
+CR |  |  | 1 |  |  |  |  |  |  | QZ3WVVQG5T8K | NA/CDS Corp Idx | CDX.NA.IG                                               30
 CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZ50LDWQ260P | NA/CDS Idx Swt | NA/CDS Corp Idx                                29
-CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZQQK6ZRQSSR | NA/CDS Idx Swt | NA/CDS Corp Idx                                26
+CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZQQK6ZRQSSR | NA/CDS Idx Swt | NA/CDS Corp Idx                                27
 CR |  |  | 1 |  |  |  |  |  |  | QZQQK6ZRQSSR | NA/CDS Idx Swt | NA/CDS Corp Idx                                          25
-CR |  |  | 1 |  |  |  |  |  |  | QZ3WVVQG5T8K | NA/CDS Corp Idx | CDX.NA.IG                                               23
-CR |  |  | 1 |  |  |  |  |  |  | QZD0D0CX58XP | NA/CDS Corp Idx | ITRAXX ASIA EX-JAPAN IG                                 20
+CR |  |  | 1 |  |  |  |  |  |  | QZD0D0CX58XP | NA/CDS Corp Idx | ITRAXX ASIA EX-JAPAN IG                                 23
+CR |  |  | 0.97 |  |  |  |  |  |  | QZ35NTGD6NVQ | NA/CDS Corp Idx | CDX.NA.HY                                            23
+CR |  |  | 1 |  |  |  |  |  |  | QZH8Z5N42P12 | NA/CDS Corp Idx | ITRAXX EUROPE SUB FINANCIALS                            22
+CR |  |  | 1 |  |  |  |  |  |  | QZH2VDCCM4LL | NA/CDS Corp Idx | ITRAXX EUROPE                                           21
 CR |  | 2031-12-20 |  |  |  |  |  |  |  | QZ122RMB45F0 | NA/CDS Idx Swt | NA/CDS Corp Idx                                 19
-CR |  |  | 0.97 |  |  |  |  |  |  | QZ35NTGD6NVQ | NA/CDS Corp Idx | CDX.NA.HY                                            18
-CR |  |  | 1 |  |  |  |  |  |  | QZH8Z5N42P12 | NA/CDS Corp Idx | ITRAXX EUROPE SUB FINANCIALS                            16
-CR |  |  | 1 |  |  |  |  |  |  | QZH2VDCCM4LL | NA/CDS Corp Idx | ITRAXX EUROPE                                           16
+CR |  |  |  |  |  |  |  |  |  | QZXGHNCZ0DRK | CR SWP/SN TRTN CORP AUCT | DTD 05/15/2026                                  17
+CR |  | 2031-12-20 |  |  |  |  |  |  |  | QZ8JVW4MT1Q9 | NA/CDS Idx Swt | NA/CDS Corp Idx                                 17
 CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZ2L0QNGK22T | NA/CDS Corp Idx | CDX.NA.HY                                     16
 CR |  |  | 0 |  |  |  |  |  |  | QZSHFLSLMS9D | NA/CDS Corp Idx | CMBX.NA.AAA                                             16
-CR |  | 2031-12-20 |  |  |  |  |  |  |  | QZ8JVW4MT1Q9 | NA/CDS Idx Swt | NA/CDS Corp Idx                                 15
-CR |  |  |  |  |  |  |  |  |  | QZXGHNCZ0DRK | CR SWP/SN TRTN CORP AUCT | DTD 05/15/2026                                  14
+CR |  | 2031-12-20 |  |  |  |  |  |  |  | QZXQCZ0W4Q5Q | NA/CDS Idx Swt | NA/CDS Corp Idx                                 15
+CR |  |  | 1 |  |  |  |  |  |  | QZXRRMWLCDW7 | NA/CDS Corp Idx | CDX.NA.IG                                               15
+CR |  |  | 1 |  |  |  |  |  |  | QZFB31MBHLT9 | NA/CDS Corp Idx | ITRAXX EUROPE                                           14
 CR |  |  | 1 |  |  |  |  |  |  | QZTQ4GTC5QMF | NA/CDS Corp Idx | ITRAXX EUROPE                                           13
-CR |  |  | 1 |  |  |  |  |  |  | QZFB31MBHLT9 | NA/CDS Corp Idx | ITRAXX EUROPE                                           13
 CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZJ1Z52J441G | NA/CDS Idx Swt | NA/CDS Corp Idx                                13
-CR |  |  | 1 |  |  |  |  |  |  | QZXRRMWLCDW7 | NA/CDS Corp Idx | CDX.NA.IG                                               12
+CR |  | 2030-12-20 | 1 |  |  |  |  |  |  | QZ9GDBQDH8LN | NA/CDS Corp Idx Tra | ITRAXX EUROPE                             12
 CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZPNK170KW11 | NA/CDS Idx Swt | NA/CDS Corp Idx                                12
+CR |  |  |  |  |  |  |  |  |  | QZ50LDWQ260P | NA/CDS Idx Swt | NA/CDS Corp Idx                                           11
+CR |  |  |  |  |  |  |  |  |  | QZQQK6ZRQSSR | NA/CDS Idx Swt | NA/CDS Corp Idx                                           11
 CR |  |  | 1 |  |  |  |  |  |  | QZ3HM9KVK2WL | NA/CDS Corp Idx | ITRAXX EUROPE CROSSOVER                                 11
 CR |  |  |  |  |  |  |  |  |  | QZ8JVW4MT1Q9 | NA/CDS Idx Swt | NA/CDS Corp Idx                                           11
 CR |  |  | 1 |  |  |  |  |  |  | QZT1GWNVP2SF | NA/CDS Corp Idx Tra | ITRAXX EUROPE CROSSOVER                             11
+CR |  |  | 1 |  |  |  |  |  |  | QZ2QZMN1CVHP | NA/CDS Corp Idx | ITRAXX AUSTRALIA                                        10
+CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZWHZQK02T3G | NA/CDS Idx Swt | NA/CDS Corp Idx                                10
 CR |  |  |  |  |  |  |  |  |  | QZVTQZ974THN | NA/CDS Corp SN | BONO TGR EN UF                                            10
 CR |  |  | 0.175029758 |  |  |  |  |  |  | QZ2V20W9PGPS | NA/CDS Corp Idx | ABX.HE.AAA                                    10
-CR |  |  |  |  |  |  |  |  |  | QZ50LDWQ260P | NA/CDS Idx Swt | NA/CDS Corp Idx                                           10
 CR |  |  | 1 |  |  |  |  |  |  | QZJRXK09Z9CF | NA/CDS Corp Idx | CMBX.NA.BBB-                                            10
 CR |  |  |  |  |  |  |  |  |  | QZJ1Z52J441G | NA/CDS Idx Swt | NA/CDS Corp Idx                                           10
 CR |  |  | 1 |  |  |  |  |  |  | QZTQ2L2MLB9C | NA/CDS Corp Idx | CMBX.NA.BBB-                                            10
 CR |  |  | 1 |  |  |  |  |  |  | QZMF6M7G77VQ | NA/CDS Corp Idx | IBOXX USD LIQUID HIGH YIELD INDEX                       10
-CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZWHZQK02T3G | NA/CDS Idx Swt | NA/CDS Corp Idx                                 9
+CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZF219WN0Z0K | NA/CDS Corp Idx | CDX.NA.IG                                      9
 CR |  | 2031-12-20 |  |  |  |  |  |  |  | QZ50LDWQ260P | NA/CDS Idx Swt | NA/CDS Corp Idx                                  8
-CR |  |  |  |  |  |  |  |  |  | QZQQK6ZRQSSR | NA/CDS Idx Swt | NA/CDS Corp Idx                                            8
-CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZF219WN0Z0K | NA/CDS Corp Idx | CDX.NA.IG                                      8
 CR |  | 2057-12-17 | 1 |  |  |  |  |  |  | QZRX6XX5GFKW | NA/CDS Corp Idx | CMBX.NA.BBB-                                   8
 CR |  |  | 0.92 |  |  |  |  |  |  | QZ4KKRQV1VJL | NA/CDS Sov Idx | CDX.EM                                                 8
+CR |  |  | 1 |  |  |  |  |  |  | QZG41WTHMVWD | NA/CDS Corp Idx | ITRAXX EUROPE                                            7
+CR |  |  | 1 |  |  |  |  |  |  | QZQ6D5XN2V02 | NA/CDS Corp Idx | CDX.NA.IG                                                7
+CR |  | 2031-12-20 |  |  |  |  |  |  |  | QZW2GQBHN22B | NA/CDS Idx Swt | NA/CDS Corp Idx                                  7
+CR |  |  | 1 |  |  |  |  |  |  | QZN3HTTN5303 | NA/CDS Corp Idx | CDX.NA.IG                                                7
+CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZ8JVW4MT1Q9 | NA/CDS Idx Swt | NA/CDS Corp Idx                                 7
+CR |  |  | 1 |  |  |  |  |  |  | QZ122RMB45F0 | NA/CDS Idx Swt | NA/CDS Corp Idx                                           7
 CR |  |  | 1 |  |  |  |  |  |  | QZ9GDBQDH8LN | NA/CDS Corp Idx Tra | ITRAXX EUROPE                                        7
 CR |  |  | 0.97 |  |  |  |  |  |  | QZBPWCGCQJ8J | NA/CDS Corp Idx Tra | CDX.NA.HY                                         7
 CR |  |  |  |  |  |  |  |  |  | QZNZNCB401PM | NA/CDS Corp Idx | ITRAXX EUROPE CROSSOVER                                   7
-CR |  |  | 1 |  |  |  |  |  |  | QZ2QZMN1CVHP | NA/CDS Corp Idx | ITRAXX AUSTRALIA                                         7
-CR |  | 2030-12-20 | 1 |  |  |  |  |  |  | QZ9GDBQDH8LN | NA/CDS Corp Idx Tra | ITRAXX EUROPE                              7
 CR |  |  | 1 |  |  |  |  |  |  | QZ0V0F76RQXW | NA/CDS Corp Idx Tra | CDX.NA.HY                                            7
 CR |  |  |  |  |  |  |  |  |  | QZLQTKZH7LMJ | NA/CDS Corp SN | MINISTRY OF FINANCE ON BEHALF OF THE STATE OF ISRAEL       7
-CR |  |  | 1 |  |  |  |  |  |  | QZ122RMB45F0 | NA/CDS Idx Swt | NA/CDS Corp Idx                                           6
-CR |  | 2031-12-20 |  |  |  |  |  |  |  | QZXQCZ0W4Q5Q | NA/CDS Idx Swt | NA/CDS Corp Idx                                  6
 CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZZL9MKKPZ76 | NA/CDS Idx Swt | NA/CDS Corp Idx                                 6
 CR |  |  | 1 |  |  |  |  |  |  | QZ5PSNZ23199 | NA/CDS Corp Idx | CMBX.NA.BBB-                                             6
 CR |  |  | 1 |  |  |  |  |  |  | QZD778CVFV6V | NA/CDS Corp Idx | CDX.EM.HY                                                6
-CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZ8JVW4MT1Q9 | NA/CDS Idx Swt | NA/CDS Corp Idx                                 6
 CR |  |  |  |  |  |  |  |  |  | QZT1GWNVP2SF | NA/CDS Corp Idx Tra | ITRAXX EUROPE CROSSOVER                               6
-CR |  |  | 1 |  |  |  |  |  |  | QZG41WTHMVWD | NA/CDS Corp Idx | ITRAXX EUROPE                                            6
-CR |  | 2031-12-20 | 1 |  |  |  |  |  |  | QZN6ZFN22T93 | NA/CDS Idx Swt | NA/CDS Corp Idx                                 6
-CR |  |  | 1 |  |  |  |  |  |  | QZN3HTTN5303 | NA/CDS Corp Idx | CDX.NA.IG                                                6
-CR |  |  | 1 |  |  |  |  |  |  | QZD4Z501K3M5 | NA/CDS Corp Idx | IBOXX USD LIQUID HIGH YIELD INDEX                        6
